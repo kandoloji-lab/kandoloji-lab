@@ -9,7 +9,6 @@
 ### 🚀 Hakkımda
 
 - 🛠️ **.NET** ile backend geliştiriyorum: REST API'ler, gerçek zamanlı iletişim ve veritabanı tasarımı.
-- 🐾 Şu an **PetMatch** üzerinde çalışıyorum: evcil hayvan sosyalleşme ve sahiplendirme platformu.
 - ✅ Önceliklerim: güvenlik, test ve okunabilir kod.
 
 ### 🧰 Kullandığım teknolojiler
